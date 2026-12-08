@@ -1,0 +1,3 @@
+c,minutes,util_sim,util_theory,wq_sim_sec,wq_theory_sec
+4,10000.0,0.8349,0.8333,9.906,9.866
+5,10000.0,0.6679,0.6667,1.971,1.96
