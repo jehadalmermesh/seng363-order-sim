@@ -75,4 +75,4 @@ Results are written to `results/`:
 - **Python + SimPy:** free, process-based DES library; readable code that maps directly onto the
   conceptual model.
 - **matplotlib:** charts for the report.
-- **Git/GitHub:** version control; every member commits their part.
+- **Git/GitHub:** version control; full history of the work.
